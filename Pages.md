@@ -1,4 +1,3 @@
-
 ## Pages
 
 All `*.md` files found under `--docdir` are parsed as Markdown
@@ -23,6 +22,28 @@ version: ...
 Recognized fields include `title`, `date`, `author`, and `version`.
 `title` is the page title; the others will be displayed
 in the page identification section.
+
+### Pages as Components
+
+Pages also provide a simplified way to define Components.
+If the front matter contains a *satisfies* header like:
+```
+satisfies:
+  standard_1:
+    control_1: description   # short form
+    control_2:
+      key_1: ...             # narrative form
+      key_2: ...
+implementation_status: _status_
+```
+this will define the page as a Component that satisfies the indicated controls
+with the associated narratives.  The same *implementation_status* is inherited
+by all satisfaction records.
+
+This is more concise than the full *component.yaml* syntax, and can be used to
+keep component metadata attached to its documentation.
+
+`ssptool validate` also validates page metadata.
 
 ### Markdown flavor
 
@@ -51,15 +72,3 @@ The following data is available to the template system:
 ## Future Plans
 
 The intent is to incorporate Pages into [[Documents]].
-
-### Pages as Components
-
-*(TBD)* Basic idea: if frontmatter contains fields: 
-
-- component:
-- implementation_status: 
-- satisfies: ...
-
-generate a Component record. Rationale: keep Component
-metadata in sync with component documentation.
-
