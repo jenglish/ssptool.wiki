@@ -25,6 +25,8 @@ in the page identification section.
 
 ### Pages as Components
 
+*(Since: 0.4.2)*
+
 Pages also provide a simplified way to define Components.
 If the front matter contains a *satisfies* header like:
 ```
