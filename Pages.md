@@ -54,6 +54,8 @@ CommonMark + GFM Tables and Strikethrough.
 
 Will probably add footnotes and wikilinks.
 
+HTML is enabled *(since: 0.4.3)*.
+
 ### Cross-references
 
 Pages are identified by their pathname relative to `--docdir`,
