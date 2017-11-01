@@ -5,7 +5,7 @@
 - `ssptool validate`: validate OpenControl data (see [[Validation]])
 - `ssptool refcheck`: check referential integrity (see [[Validation]])
 - `ssptool report _reportid_`: generate report (see [[Reports]])
-- `ssptool document _documentid_`: generate documnet (see [[Documents]]
+- `ssptool document _documentid_`: generate document (see [[Documents]]
 
 ## Options:
 - `--config <file>` -- specify configuration file
