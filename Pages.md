@@ -1,7 +1,7 @@
 ## Pages
 
 All `*.md` files found under `--docdir` are parsed as Markdown
-and added to the Pages menu.
+and added to the Pages menu.  Pages may be incorporated into [[Documents]].
 
 (The default `--docdir` is `./markdowns`, following compliance-masonry
 conventions.)
@@ -61,6 +61,10 @@ HTML is enabled *(since: 0.4.3)*.
 Pages are identified by their pathname relative to `--docdir`,
 including the `.md` extension.
 
+**NOTE** this is not set in stone and may be revised in future.
+Considering using the file stem (basename minus extension and directory)
+as the primary key instead.
+
 ### Heading levels
 
 The default page template uses H1 for the page title.
@@ -72,7 +76,3 @@ The following data is available to the template system:
 
 - `page.html` - HTML rendering of page contents
 - `page.data` - frontmattter metadata
-
-## Future Plans
-
-The intent is to incorporate Pages into [[Documents]].
