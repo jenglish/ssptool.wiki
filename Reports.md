@@ -9,7 +9,7 @@ Reports can generate JSON or CSV data *(CSV TBD)*, and can also be viewed in the
 On the command-line:
 
 ```
-ssptool report $reportid --format=[json|csv]
+ssptool report $reportid param=value... --format=[json|csv]
 ```
 
 With no arguments, `ssptool report` lists the available reports.
@@ -18,12 +18,14 @@ With no arguments, `ssptool report` lists the available reports.
 
 ## Completion status (reportid: `completion`)
 
-For each Control referenced in any Certification,
+Inputs: profile=_certificationid_
+
+For each Control referenced in the specified _certification_,
 tabulates the number of Components which satisfy the control,
-grouped by `implementation_status`.
+grouped by implementation_status.
 
 ```
-% ssptool report completion --format=csv
+% ssptool report completion profile=FedRAMP-low --format=csv
 ( ... example TBD, CSV NYI ... )
 ```
 
