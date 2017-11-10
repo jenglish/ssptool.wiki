@@ -14,11 +14,14 @@ documents:
       - page: designated-contacts.md
       - title: Security Controls
         generate: controls
-        profile: FedRAMP-low
       - title: System Components
         generate: components
       - title: Conclusion and action items
         page: ssp-conclusion.md
+      - title: Appendix - Compliance Report
+        report: completion
+          params:
+            profile: FedRAMP-low
 ```
 Then at the command-line, run
 
