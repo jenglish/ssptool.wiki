@@ -28,31 +28,36 @@ Then at the command-line, run
 ```/bin/sh
 ssptool document SSP > SSP.html
 ```
-Output is a single ginormous (currently unstyled) HTML file.
+Output is a single ginormous HTML file.
 
 Multiple documents may be defined.
 For example you might want to generate tailored System Security Plans for different audiences,
 administrator or employee handbooks, etc.
 
-Printing is still an open issue.
+## Sections
 
-## Section types
+Each section has *title*, an optional *page* containing introductory text,
+and a recursive list of *contents*.
 
-Each section has a *type*, a *title*, and a recursive list of *contents*
-Available page types are:
+Various *generators* are available, which can produce 
+the list of subsections and/or page body.
 
-### Plain pages (`generate: page`)
+### Default (`generate: section`)
 
 - Specify `page:` *pageid.md* in the config file
 - title: is taken from page metadata if not specified
-- `generate: page` is implied if `page:` is specified.
 
-### Reports (`generate: report`) (not yet implemented)
+### Reports (`generate: report`)
+
+This is the default generator if `report:` is listed.
+Additional properties:
+- report: *reportid*
+- params: dictionary of report query parameters
 
 ### Security Controls (`generate: controls`)
 
-- Specify `profile:` *profileid* where *profileid* is the name of a certification.
-- Generates a subsection for each satisfied control in the profile
+Generates a subsection for each satisfied control,
+grouped by control family.
 
 ### System Components (`generate: components`)
 
