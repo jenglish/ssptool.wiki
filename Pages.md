@@ -49,12 +49,12 @@ keep component metadata attached to its documentation.
 
 ### Markdown flavor
 
-Currently uses `markdown-it` default options, namely
-CommonMark + GFM Tables and Strikethrough.
+Currently uses `markdown-it` default options
+(CommonMark plus GFM Tables and Strikethrough),
+with the following extensions:
 
-Will probably add footnotes and wikilinks.
-
-HTML is enabled *(since: 0.4.3)*.
+- HTML is enabled *(since: 0.4.3)*
+- [wikilinks](https://github.com/jsepia/markdown-it-wikilinks) *(since: 0.5.0)*
 
 ### Cross-references
 
