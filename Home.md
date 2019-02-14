@@ -1,6 +1,6 @@
 Welcome to the ssptool wiki!  Feel free to edit!
 
-ssptool is still under active early development, here's a rough outline of where I see it going:
+Here's a rough outline of where I see it going:
 
 Main tabs in browser front-end:
 
@@ -23,4 +23,3 @@ Main tabs in browser front-end:
   - assembled from Pages, Reports, and Generators
   - organization specified in config file
   - possible to generate multiple SSPs with different profiles/sections to satisfy different contractor requirements.
-
