@@ -8,9 +8,11 @@
 - `ssptool document _documentid_`: generate document (see [[Documents]])
 
 ## Options:
-- `--config <file>` -- specify configuration file
-- `--datadir <dir>` -- specify path to OpenControl data
-- `--docdir <dir>` -- path to Markdown documents
+- `--config <file>` -- specify configuration file (default `./ssptool.yaml`)
+- `--datadir <dir>` -- specify path to OpenControl data (default `./opencontrols`)
+- `--docdir <dir>` -- path to Markdown documents (default `./markdowns`)
 
-Defaults are `--datadir=./opencontrols`, `--docdir=./markdowns`,
-as per `compliance-masonry` conventions.
+Defaults for `--datadir` and `--docdir` are per `compliance-masonry` conventions.
+
+## Configuration file:
+Options may be specified on the command line or in the local configuration file. The config file also contains document definitions (see [[Documents]]).
