@@ -14,13 +14,16 @@ delimited by lines consisting of three dashes:
 ```
 ---
 title: ...
-date: ...
 author: ...
+date: ...
+last_modified: ... (since 0.4.6)
 version: ...
 ---
 ```
-Recognized fields include `title`, `date`, `author`, and `version`.
-`title` is the page title; the others will be displayed
+Recognized fields include `title`, `author`, `date`, `last_modified`, and `version`,
+as well as component metadata fields (see below).
+
+`title` is the page title; the other headers will be displayed
 in the page identification section.
 
 ### Pages as Components
@@ -39,11 +42,15 @@ satisfies:
 implementation_status: _status_
 ```
 this will define the page as a Component that satisfies the indicated controls
-with the associated narratives.  The same *implementation_status* is inherited
-by all satisfaction records.
+with the associated narratives.  Other component metadata headers include:
+- `component`: component name (default taken from page ID)
+- `system`
+- `implementation_status`
+- `responsible_role`
+The same *implementation_status* is inherited by all satisfaction records.
 
 This is more concise than the full *component.yaml* syntax, and can be used to
-keep component metadata attached to its documentation.
+keep component metadata attached to its documentation. Recognized component metadata
 
 `ssptool validate` also validates page metadata.
 
