@@ -1,5 +1,14 @@
 ## Extensions to OpenControl data model
 
+`ssptool` includes [JSON schema](https://json-schema.org/) translations of the OpenControl kwalify schemas,
+including a few extensions to the base data model.
+
+**TIP:** visit https://json-schema.app/ and point it at the web application `/schemas/` route to browse:
+- `/schemas/component.json`
+- `/schemas/standard.json`
+- `/schemas/certification.json`
+- `/schemas/page.json`
+
 ### Control mappings
 
 _(added in: v0.4.5)_
