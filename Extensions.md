@@ -1,6 +1,47 @@
 ## Extensions to OpenControl data model
 
-### Nested narrative sections
+### Control mappings
+
+_(added in: v0.4.5)_
+
+The OpenControl schema for Certifications represents a subset of Controls drawn from one or more Standards as a dictionary with empty values:
+```
+standards:
+  NIST-800-171r1:
+    3.1.1: {}
+    3.1.2: {}
+    3.1.3: {}
+    ...
+```
+SSPTOOL extends this schema to support control mappings, whereby a Control in one Standard may be mapped to one or more Controls in another (for example mapping NIST 800-171 requirements to NIST 800-53 controls):
+```
+standards:
+  NIST-800-171r1:
+    3.1.1: 
+      mapping:
+        NIST-800-53:
+          - AC-2
+          - AC-3
+          - AC-17
+    3.1.2: 
+      mapping:
+        NIST-800-53:
+          - AC-2
+          - AC-3
+          - AC-17
+    3.1.3:
+      mapping:
+        NIST-800-53:
+          - AC-4
+    ...
+```
+SSPTOOL interprets this as: any Component which satisfies any of NIST-800-53 `AC-2`, `AC-3`, or `AC-17` also satisfies NIST-800-171r1 `3.1.1` and `3.1.2`.
+
+### ~Nested narrative sections~
+
+_(added in: v0.4.2)_
+
+_(to be removed: not really needed, control descriptions are interpreted as Markdown as of v0.5.0)_
 
 The OpenControl schema for controls only contains a
 single, text-valued `description` field.
@@ -35,37 +76,3 @@ AC-1:
       text: ...
     ...
 ```
-### Control mappings
-
-The OpenControl schema for Certifications represents a subset of Controls drawn from one or more Standards as a dictionary with empty values:
-```
-standards:
-  NIST-800-171r1:
-    3.1.1: {}
-    3.1.2: {}
-    3.1.3: {}
-    ...
-```
-SSPTOOL extends this schema to support control mappings, whereby a Control in one Standard may be mapped to one or more Controls in another (for example mapping NIST 800-171 requirements to NIST 800-53 controls):
-```
-standards:
-  NIST-800-171r1:
-    3.1.1: 
-      mapping:
-        NIST-800-53:
-          - AC-2
-          - AC-3
-          - AC-17
-    3.1.2: 
-      mapping:
-        NIST-800-53:
-          - AC-2
-          - AC-3
-          - AC-17
-    3.1.3:
-      mapping:
-        NIST-800-53:
-          - AC-4
-    ...
-```
-SSPTOOL interprets this as: any Component which satisfies any of NIST-800-53 `AC-2`, `AC-3`, or `AC-17` also satisfies NIST-800-171r1 `3.1.1` and `3.1.2`.
