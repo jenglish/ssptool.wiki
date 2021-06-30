@@ -44,7 +44,7 @@ standards:
           - AC-4
     ...
 ```
-SSPTOOL interprets this as: any Component which satisfies any of NIST-800-53 `AC-2`, `AC-3`, or `AC-17` also satisfies NIST-800-171r1 `3.1.1` and `3.1.2`.
+SSPTOOL interprets this as: any Component which satisfies any of NIST-800-53 `AC-2`, `AC-3`, or `AC-17` _may be relevant_ to NIST-800-171r1 `3.1.1` and `3.1.2`.
 
 ### ~Nested narrative sections~
 
